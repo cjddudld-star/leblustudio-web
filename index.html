@@ -411,6 +411,37 @@ html[data-lang="en"] .steps dd{letter-spacing:0}
 }
 .process-note{font-size:12.4px;line-height:1.7;color:rgba(244,241,230,.55);max-width:54ch;letter-spacing:-.008em}
 html[data-lang="en"] .process-note{letter-spacing:0}
+.floor{margin-top:clamp(30px,4.4vw,46px)}
+.floor-head{
+  display:flex;flex-wrap:wrap;gap:8px 20px;align-items:baseline;justify-content:space-between;
+  padding-top:18px;border-top:1px solid var(--line-cream-soft);
+}
+.floor-k{
+  font-family:var(--mono);font-size:8.2px;letter-spacing:.18em;text-transform:uppercase;color:var(--copper-lt);
+}
+.floor-note{font-size:11.9px;line-height:1.6;color:rgba(244,241,230,.5);letter-spacing:-.004em}
+@media(max-width:620px){.floor-head{display:block}.floor-note{margin-top:6px}}
+html[data-lang="en"] .floor-note{letter-spacing:0}
+.floor-grid{
+  margin:14px 0 0;padding:0;list-style:none;
+  display:grid;grid-template-columns:repeat(2,1fr);gap:12px 10px;
+}
+@media(min-width:760px){.floor-grid{grid-template-columns:repeat(4,1fr);gap:14px}}
+.floor-grid li{margin:0;min-width:0}
+.floor-grid figure{
+  margin:0;aspect-ratio:3/2;overflow:hidden;
+  background:rgba(244,241,230,.06);border:1px solid var(--line-cream-soft);
+}
+.floor-grid img{
+  width:100%;height:100%;object-fit:cover;display:block;
+  transition:transform .8s cubic-bezier(.2,.7,.2,1);
+}
+.floor-grid li:hover img{transform:scale(1.03)}
+.floor-cap{
+  margin-top:9px;font-family:var(--mono);font-size:8px;letter-spacing:.15em;
+  text-transform:uppercase;color:rgba(244,241,230,.55);
+}
+.floor-cap span{color:var(--copper-lt)}
 
 /* ── CAPABILITY ─────────────────────────────────────────── */
 .cap-head{display:flex;flex-wrap:wrap;gap:22px;justify-content:space-between;align-items:flex-end}
@@ -516,7 +547,7 @@ html[data-lang="en"] .cert p{letter-spacing:0}
 
 .studio-grid{
   margin-top:clamp(30px,4.4vw,44px);
-  display:grid;gap:clamp(26px,4vw,46px);
+  display:grid;gap:clamp(26px,4vw,46px);align-items:start;
 }
 @media(min-width:860px){.studio-grid{grid-template-columns:1.1fr .9fr}}
 .figs{display:grid;grid-template-columns:76px 1fr;gap:0;border-top:1px solid var(--line)}
@@ -545,6 +576,19 @@ html[data-lang="en"] .visit-card p{letter-spacing:0}
 .visit-card .map-link span{font-family:var(--mono);font-size:10px}
 .visit-links{display:flex;flex-wrap:wrap;gap:14px;align-items:center;margin-top:12px}
 .visit-links .map-link{margin-top:0}
+.archive-photo{
+  margin:clamp(22px,3vw,30px) 0 0;max-width:520px;
+}
+.archive-photo img{
+  width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;display:block;
+  border:1px solid var(--line-soft);border-radius:2px;background:var(--cream);
+  transition:transform .7s cubic-bezier(.16,1,.3,1);
+}
+.archive-photo:hover img{transform:scale(1.01)}
+.archive-photo figcaption{
+  margin-top:9px;font-family:var(--mono);font-size:8.2px;letter-spacing:.14em;
+  text-transform:uppercase;color:var(--muted);
+}
 .visit-media{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:14px}
 .visit-media .visit-map{grid-column:1 / -1}
 @media(min-width:720px){
@@ -962,6 +1006,31 @@ html[data-lang="en"] .foot-info dd{letter-spacing:0}
         </li>
       </ol>
 
+      <div class="floor reveal">
+        <div class="floor-head">
+          <p class="floor-k">On the floor</p>
+          <p class="floor-note" data-en="Photographed on our own production floor — one frame for each stage.">생산 현장에서 찍은 사진 — 단계마다 한 장씩.</p>
+        </div>
+        <ul class="floor-grid">
+          <li>
+            <figure><img src="images/floor-cutting.jpg" alt="분필선을 따라 데님을 재단하는 현장" loading="lazy" width="1200" height="800"></figure>
+            <p class="floor-cap"><span data-en="Pattern &amp; cutting">패턴 · 재단</span></p>
+          </li>
+          <li>
+            <figure><img src="images/floor-sewing.jpg" alt="본생산 봉제 — 재봉 바늘 아래로 지나가는 데님" loading="lazy" width="1200" height="800"></figure>
+            <p class="floor-cap"><span data-en="Sewing">봉제</span></p>
+          </li>
+          <li>
+            <figure><img src="images/floor-washing.jpg" alt="인디고 워싱 탕에서 워싱 중인 데님" loading="lazy" width="1200" height="800"></figure>
+            <p class="floor-cap"><span data-en="Washing">워싱</span></p>
+          </li>
+          <li>
+            <figure><img src="images/floor-handwork.jpg" alt="입체 다리관 위에서 위스커링과 샌딩을 넣는 수작업 공정" loading="lazy" width="1200" height="800"></figure>
+            <p class="floor-cap"><span data-en="Hand finishing">수작업</span></p>
+          </li>
+        </ul>
+      </div>
+
       <div class="process-foot">
         <p class="process-note" data-en="Total lead time depends on the item, quantity, fabric and wash difficulty. We put the schedule together with you during consultation.">전체 일정은 품목·수량·원단·워싱 난이도에 따라 달라집니다. 상담 시 일정표를 함께 정리해 드립니다.</p>
         <a class="btn btn-cream" href="#inquiry" data-en="Talk through the process <span class=&quot;ar&quot;>→</span>">프로세스 상담하기 <span class="ar">→</span></a>
@@ -982,22 +1051,22 @@ html[data-lang="en"] .foot-info dd{letter-spacing:0}
 
       <ul class="goods">
         <li class="good reveal">
-          <figure><img src="images/laser-02.jpg" alt="생지 데님 위 레이저 각인 디테일" loading="lazy" width="900" height="1125"></figure>
-          <p class="good-k">Raw &amp; laser</p>
-          <h3 data-en="Raw denim, laser engraved">생지 데님 · 레이저</h3>
-          <p data-en="Laser engraving on raw indigo, before any washing. The fabric is judged in its raw state first.">생지 인디고에 레이저로 패턴을 새깁니다. 워싱 전 원단 상태를 먼저 봅니다.</p>
+          <figure><img src="images/denim-laser-engraving.jpg" alt="레이저 각인 중인 데님 — 타는 지점에서 연기가 올라옵니다" loading="lazy" width="900" height="1125"></figure>
+          <p class="good-k">Laser</p>
+          <h3 data-en="Laser engraving">레이저 각인</h3>
+          <p data-en="Laser engraves pattern and fade into the denim; intensity is set on the fabric before bulk.">레이저로 데님에 패턴과 페이드를 새깁니다. 원단 상태에 맞춰 각인 세기를 먼저 잡습니다.</p>
         </li>
         <li class="good reveal">
-          <figure><img src="images/washed-02.jpg" alt="워시드 데님의 솔기와 색감 디테일" loading="lazy" width="900" height="1125"></figure>
+          <figure><img src="images/denim-wash-drum.jpg" alt="인디고 워싱 탕 안에서 돌아가는 데님" loading="lazy" width="900" height="1125"></figure>
           <p class="good-k">Washed</p>
           <h3 data-en="Washed denim">워시드 데님</h3>
           <p data-en="Washing gives a softer hand and a lived-in colour. Tubs change — the approved standard does not.">워싱으로 부드러운 촉감과 빈티지한 색을 냅니다. 탕이 바뀌어도 승인 기준은 그대로입니다.</p>
         </li>
         <li class="good reveal">
-          <figure><img src="images/wash-03.jpg" alt="스크래퍼 타입별 워싱 샘플 보드" loading="lazy" width="900" height="1125"></figure>
-          <p class="good-k">Wash development</p>
-          <h3 data-en="Wash development — scraper">워싱 개발 · 스크래퍼</h3>
-          <p data-en="Scraper types are sampled one by one to set the approval standard. Ozone and laser washing are developed here too.">스크래퍼 타입별로 샘플을 만들어 승인 기준을 잡습니다. <span class="nw">오존·레이저 워싱</span>도 이 단계에서 개발합니다.</p>
+          <figure><img src="images/denim-hand-finishing.jpg" alt="입체 다리관에 씌운 데님에 위스커링과 핸드 피니시를 넣는 현장" loading="lazy" width="900" height="1125"></figure>
+          <p class="good-k">Hand finishing</p>
+          <h3 data-en="Whiskering &amp; hand finishing">수작업 · 위스커링</h3>
+          <p data-en="Whiskering and sanding are placed by hand on 3D leg forms, then checked against the approved standard before bulk.">3D 다리관에 데님을 씌워 위스커링과 샌딩을 손으로 넣습니다. 본생산 전 승인 기준과 대조합니다.</p>
         </li>
         <li class="good reveal">
           <figure><img src="images/cord-04.jpg" alt="코듀로이 골 조직 클로즈업" loading="lazy" width="900" height="1125"></figure>
@@ -1121,6 +1190,10 @@ html[data-lang="en"] .foot-info dd{letter-spacing:0}
             <dt data-en="Field">업종</dt>
             <dd data-en="Denim apparel OEM · ODM">데님 의류 OEM · ODM</dd>
           </dl>
+          <figure class="archive-photo">
+            <img src="images/studio-label-archive.jpg" alt="leblu 자사 라벨이 달린 데님과 샘플 아카이브" loading="lazy" width="1600" height="1067">
+            <figcaption data-en="In-house label &amp; sample archive">자사 라벨 · 샘플 아카이브</figcaption>
+          </figure>
         </div>
         <div class="visit-card reveal">
           <h3 data-en="Visit LeBlu Studio">르블르스튜디오 방문</h3>
