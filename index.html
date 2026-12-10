@@ -6,6 +6,10 @@
 <title>leblu studio,</title>
 <meta name="description" content="㈜르블르스튜디오 — 메이드 인 코리아 데님 OEM·ODM 파트너. 기획, 원단 소싱, 패턴, 봉제, 워싱, 최종 QC까지 한 팀이 끝까지 책임지고 납품합니다.">
 <meta name="theme-color" content="#12295A">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..600;1,6..96,400&family=JetBrains+Mono:wght@400;500&display=swap">
 <style>
 /* ─────────────────────────────────────────────────────────────
    leblu studio, — global B2B homepage
@@ -519,7 +523,10 @@ html[data-lang="en"] .visit-card p{letter-spacing:0}
   .visit-media .visit-map{grid-column:auto}
 }
 .visit-photo{border:1px solid var(--line-soft);border-radius:2px;overflow:hidden;aspect-ratio:4/3;background:var(--cream)}
-.visit-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.visit-photo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .7s cubic-bezier(.16,1,.3,1)}
+.visit-photo:hover img{transform:scale(1.03)}
+.cap img,.tiles img{transition:transform .7s cubic-bezier(.16,1,.3,1)}
+.cap figure:hover img,.tiles figure:hover img{transform:scale(1.025)}
 .visit-map{border:1px solid var(--line-soft);border-radius:2px;overflow:hidden;aspect-ratio:4/3;background:var(--cream)}
 .visit-map svg{width:100%;height:100%;display:block}
 .visit-hours{
@@ -1527,6 +1534,49 @@ html[data-lang="en"] .foot-info dd{letter-spacing:0}
     }).join('');
     result.classList.add('show');
     result.scrollIntoView({behavior:'smooth', block:'center'});
+
+    /* 외부 웹(leblustudio.com)에서는 실제 메일(le_blu@naver.com)로도 자동 발송 + mailto 보조 버튼 제공 */
+    var isExternalWeb = /^https?:$/.test(window.location.protocol) && !/pickle/i.test(window.location.hostname);
+    if (isExternalWeb) {
+      var acts = result.querySelector('.acts');
+      var actNote = result.querySelector('.act-note');
+      var mailBody = rows.map(function(r){ return r[0] + ': ' + r[1]; }).join('\n');
+      var mailHref = 'mailto:le_blu@naver.com?subject=' + encodeURIComponent('[leblu studio,] 제작 문의 — ' + data.brand) + '&body=' + encodeURIComponent(mailBody);
+      if (acts) {
+        acts.innerHTML = '<a class="btn btn-cream" href="' + mailHref + '">' + (isEn() ? 'Open in Mail app <span class="ar">→</span>' : '메일 앱으로도 보내기 <span class="ar">→</span>') + '</a>';
+      }
+      if (actNote) {
+        actNote.textContent = isEn() ? 'Sending your inquiry directly to le_blu@naver.com…' : 'le_blu@naver.com 으로 문의를 바로 전송하고 있어요…';
+      }
+      fetch('https://formsubmit.co/ajax/le_blu@naver.com', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
+        body: JSON.stringify({
+          _subject: '[leblu studio,] 제작 문의 — ' + data.brand,
+          _template: 'table',
+          Brand: data.brand,
+          Name: data.name,
+          Phone: data.phone,
+          Email: data.email,
+          Quantity: data.qty || dash,
+          Season: data.season || dash,
+          TargetPrice: data.price || dash,
+          Fabric_Pattern: radioText('fabric') + ' / ' + radioText('pattern'),
+          Experience: radioText('exp'),
+          ContactWay: radioText('way'),
+          Reference: data.ref || dash,
+          Details: data.msg
+        })
+      }).then(function(res){
+        if (res.ok && actNote) {
+          actNote.textContent = isEn() ? 'Sent directly to our studio email (le_blu@naver.com).' : '르블르스튜디오 대표 메일(le_blu@naver.com)로 바로 접수되었습니다.';
+        }
+      }).catch(function(){
+        if (actNote) {
+          actNote.textContent = isEn() ? 'Please tap the button above to send via your mail app.' : '위 버튼을 눌러 메일 앱에서 전송해 주세요.';
+        }
+      });
+    }
   });
 
   /* 오류 표시는 입력하면 바로 해제 */
