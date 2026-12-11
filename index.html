@@ -333,6 +333,7 @@ html[data-lang="en"] .stmt-q{
 }
 .stmt-facts span{font-size:12.3px;color:var(--slate);letter-spacing:-.01em}
 .stmt-facts small{font-size:11px;color:var(--muted);letter-spacing:0}
+.stmt-facts .stmt-note{margin:0;padding-top:2px;max-width:58ch;font-size:12.3px;line-height:1.62;color:var(--slate);letter-spacing:-.01em;text-wrap:pretty}
 
 /* ── WHY ────────────────────────────────────────────────── */
 .why-grid{display:grid;gap:clamp(26px,4vw,56px);align-items:stretch}
@@ -880,6 +881,7 @@ html[data-lang="en"] .foot-info dd{letter-spacing:0}
       <div class="stmt-facts">
         <div><b>20+</b><span data-en="Korean fashion brands supplied">국내 패션 브랜드와 거래</span></div>
         <div><b>Reorder</b><span data-en="Tens of thousands of units on a single style">단일 스타일 수만 장 규모 리오더</span></div>
+        <p class="stmt-note" data-en="Fabric is pre-secured for reorders, with color and fit matched against first-production samples and records.">리오더에 대비해 원단을 미리 확보하고, 첫 생산 샘플·기록 기준으로 색과 핏을 맞춰 납품합니다.</p>
         <small data-en="Client names are not disclosed without consent.">거래처명은 동의 없이 공개하지 않습니다.</small>
       </div>
     </div>
@@ -1296,7 +1298,7 @@ html[data-lang="en"] .foot-info dd{letter-spacing:0}
           <div class="field">
             <span class="flabel" data-en="Fabric">원단</span>
             <div class="chips-row" role="radiogroup" aria-label="원단 보유 여부" data-en-aria="Fabric owned">
-              <label><input type="radio" name="fabric" value="보유" checked><span data-en="Owned">보유</span></label>
+              <label><input type="radio" name="fabric" value="보유"><span data-en="Owned">보유</span></label>
               <label><input type="radio" name="fabric" value="미보유"><span data-en="Not owned">미보유</span></label>
               <label><input type="radio" name="fabric" value="기타"><span data-en="Other">기타</span></label>
             </div>
@@ -1304,7 +1306,7 @@ html[data-lang="en"] .foot-info dd{letter-spacing:0}
           <div class="field">
             <span class="flabel" data-en="Pattern">패턴</span>
             <div class="chips-row" role="radiogroup" aria-label="패턴 보유 여부" data-en-aria="Pattern owned">
-              <label><input type="radio" name="pattern" value="보유" checked><span data-en="Owned">보유</span></label>
+              <label><input type="radio" name="pattern" value="보유"><span data-en="Owned">보유</span></label>
               <label><input type="radio" name="pattern" value="미보유"><span data-en="Not owned">미보유</span></label>
               <label><input type="radio" name="pattern" value="기타"><span data-en="Other">기타</span></label>
             </div>
@@ -1550,7 +1552,7 @@ html[data-lang="en"] .foot-info dd{letter-spacing:0}
   }
   function radioText(name){
     var el = form.querySelector('input[name="' + name + '"]:checked');
-    if (!el) return '';
+    if (!el) return isEn() ? 'Not selected' : '미선택';
     var lab = el.closest('label');
     var sp = lab ? lab.querySelector('span') : null;
     var t = sp ? sp.textContent.trim() : (lab ? lab.textContent.trim() : el.value);
