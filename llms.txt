@@ -43,6 +43,14 @@ Washing is developed and managed with LeBlu Studio's wash partners and checked a
 - Track record: 20+ Korean fashion brands supplied; reorders of tens of thousands of units on a single style.
 - Client names are not disclosed without consent.
 
+## Maker's Note 01 — why denim drifts in bulk and reorders
+
+When bulk production or a reorder misses the sample fit, the cause is rarely sewing skill — it is fabric lot variation and unadjusted shrinkage. https://leblustudio.com/#notes (English: https://leblustudio.com/en/#notes)
+
+1. Pre-cutting fabric lot inspection — even under the same item code, denim and cotton twill vary subtly in density and weight across production lots. Fabric lots are inspected before cutting, and materials are replaced or recalibrated when they fall outside tolerance.
+2. Shrinkage-adjusted pattern re-drafting — stretch denim cannot rely on flat measurements alone. Actual fabric shrinkage test results are fed back into the pattern so knee, rise and hem lines hold after washing.
+3. Washing bath and reorder consistency — post-washing defines the final garment. Bath-level washing data and production standards are kept together so initial bulk orders and reorders hold the same fit and tone the brand expects.
+
 ## Certifications (Korea)
 
 - INNO-BIZ — Technology-innovation SME certification
@@ -63,8 +71,9 @@ Washing is developed and managed with LeBlu Studio's wash partners and checked a
 
 ## Pages
 
-- [leblu studio, — 한국어 홈페이지](https://leblustudio.com/): 회사 소개, 프로세스, 생산 범위, 인증·스튜디오, FAQ, 제작 문의
-- [leblu studio, — English homepage](https://leblustudio.com/en/): Why LeBlu, process, capabilities, certification & studio, FAQ, inquiry
+- [leblu studio, — 한국어 홈페이지](https://leblustudio.com/): 회사 소개, 프로세스, 생산 범위, 인증·스튜디오, 실무 노트(MAKER'S NOTE), FAQ, 제작 문의
+- [leblu studio, — English homepage](https://leblustudio.com/en/): Why LeBlu, process, capabilities, certification & studio, Maker's Note, FAQ, inquiry
+- [Maker's Note 01 — why denim drifts](https://leblustudio.com/#notes): fabric lot inspection, shrinkage-adjusted pattern, washing bath & reorder consistency
 - [Sitemap](https://leblustudio.com/sitemap.xml)
 
 ## 국문 요약
@@ -75,6 +84,7 @@ Washing is developed and managed with LeBlu Studio's wash partners and checked a
 - **워싱·가공**: 노말·바이오·스톤·애시드·블리치·엔자임, 오존 워싱, 레이저 워싱(각인), 샌딩·위스커링·탠팅·오버다이 등 수작업, 라벨·부자재·패키지 통합 제안
 - **원스톱 프로세스**: 상담 및 스펙 검토 → 패턴·원단/워싱 샘플링 → 본생산 투입(원단 선확보·로트 검사) → 전수 QC 및 출고 — 기획·원단 소싱·패턴·봉제·워싱·최종 QC를 한 팀이 국내에서 관리
 - **리오더 일관성**: 리오더용 원단을 미리 확보하고 로트별 검사, 워싱은 승인 기준 샘플과 대조해 탕 차이를 관리. 같은 패턴·같은 워싱 기준·같은 검수로 다음 시즌 리오더까지 이어 감
+- **실무 노트 01 (MAKER'S NOTE)**: 같은 스펙인데도 메인 생산·리오더에서 핏과 워싱이 흔들리는 이유는 대부분 봉제 실력이 아니라 원단 로트 편차와 수축률 계산. ① 메인 투입 전 원단 선확보·로트(Lot) 편차 검사(기준을 벗어나면 원단 교체나 조건 재조정) ② 수축률 테스트 결과를 반영한 패턴 재수정(워싱 후에도 무릎·밑위·밑단 라인 유지) ③ 워싱 탕별 편차 데이터·작업 기준 관리로 초도와 리오더의 핏·컬러감 유지
 - **인증**: 이노비즈(INNO-BIZ), 메인비즈(MAIN-BIZ), 벤처기업(VENTURE), 여성기업(WOMEN-OWNED)
 - **상담**: 국내 브랜드와 해외 브랜드·외국인 바이어 모두 상담·제작 가능(영문 페이지 https://leblustudio.com/en/). 이메일 le_blu@naver.com · 전화 +82 10-8961-1614 · 인스타그램 @leblu_studio · 서울 사옥 방문은 예약제(월–금 10:00–18:00)
 - **조건 안내**: MOQ·샘플비·단가는 숫자로 못 박지 않고 스타일·원단에 따라 상담 후 안내. 리드타임은 품목·수량·원단·워싱 난이도에 따라 달라 상담 시 일정표를 함께 정리

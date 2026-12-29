@@ -614,6 +614,39 @@ html[data-lang="en"] .visit-card p{letter-spacing:0}
   font-family:var(--mono);font-size:8.6px;letter-spacing:.14em;text-transform:uppercase;color:var(--slate);
 }
 
+/* ── MAKER'S NOTE (실무 아티클) ─────────────────────────── */
+.notes{background:var(--cream);border-top:1px solid var(--line-soft)}
+.notes-grid{display:grid;gap:clamp(30px,4.4vw,56px)}
+@media(min-width:900px){.notes-grid{grid-template-columns:5.1fr 6.9fr;gap:64px;align-items:start}}
+.notes-head{display:flex;flex-direction:column;align-items:flex-start}
+.notes-head .dsp{margin-top:16px;max-width:12.5em}
+.notes-head .lede{margin-top:16px;max-width:31em}
+.notes-more{margin-top:clamp(20px,2.6vw,28px)}
+.notes-list{border-top:1px solid var(--line)}
+.notes-list li{
+  display:grid;grid-template-columns:42px 1fr;gap:12px;
+  padding:clamp(22px,3vw,30px) 0;border-bottom:1px solid var(--line-soft);
+}
+@media(min-width:620px){.notes-list li{grid-template-columns:58px 1fr;gap:20px}}
+.notes-list .n-idx{
+  font-family:var(--serif);font-size:25px;line-height:1;color:var(--copper);
+  letter-spacing:-.02em;padding-top:1px;
+}
+.notes-list .kick{
+  font-family:var(--mono);font-size:8.4px;letter-spacing:.18em;text-transform:uppercase;
+  color:var(--muted);margin-bottom:7px;
+}
+.notes-list h3{
+  font-size:17px;font-weight:600;letter-spacing:-.032em;line-height:1.42;
+  color:var(--indigo);text-wrap:balance;
+}
+html[data-lang="en"] .notes-list h3{letter-spacing:-.01em}
+.notes-list p.body{
+  margin-top:8px;font-size:13.2px;line-height:1.78;color:var(--slate);
+  letter-spacing:-.008em;max-width:60em;text-wrap:pretty;
+}
+html[data-lang="en"] .notes-list p.body{letter-spacing:0}
+
 /* ── FAQ ────────────────────────────────────────────────── */
 .faq{background:var(--paper);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
 .faq-list{margin-top:clamp(26px,4vw,42px);border-top:1px solid var(--line)}
@@ -1461,6 +1494,47 @@ html[data-lang="en"] .foot-info dd{letter-spacing:0}
     </div>
   </section>
 
+  <!-- ── MAKER'S NOTE ─────────────────────────────────── -->
+  <section class="sec notes" id="notes">
+    <div class="wrap">
+      <div class="notes-grid">
+        <div class="notes-head reveal">
+          <p class="label" data-en="MAKER'S NOTE · 01" data-ko="MAKER'S NOTE · 01">MAKER'S NOTE · 01</p>
+          <h2 class="dsp" data-en="Why Denim Reorders Drift — And How We Control It in Seoul" data-ko="왜 같은 스펙인데 메인 생산에서 핏과 워싱이 흔들릴까?">Why Denim Reorders Drift — And How We Control It in Seoul</h2>
+          <p class="lede" data-en="When bulk production or reorders miss the sample fit, the cause is rarely sewing skill—it is fabric lot variation and unadjusted shrinkage." data-ko="샘플 때는 완벽했던 데님이 메인 생산이나 리오더에서 무너지는 이유는 대부분 봉제 실력이 아니라 ‘원단 로트’와 ‘수축률 계산’에 있습니다.">When bulk production or reorders miss the sample fit, the cause is rarely sewing skill—it is fabric lot variation and unadjusted shrinkage.</p>
+          <p class="notes-more"><a class="link-arrow" href="#inquiry" data-en="Talk to LeBlu Studio <span>→</span>" data-ko="제작 상담 문의 &lt;span&gt;→&lt;/span&gt;">Talk to LeBlu Studio <span>→</span></a></p>
+        </div>
+
+        <ol class="notes-list">
+          <li class="reveal">
+            <span class="n-idx" aria-hidden="true">01</span>
+            <div>
+              <p class="kick">Fabric lot</p>
+              <h3 data-en="Pre-Cutting Fabric Lot Inspection" data-ko="원단 선확보와 로트(Lot) 편차 검사">Pre-Cutting Fabric Lot Inspection</h3>
+              <p class="body" data-en="Even under the same item code, denim and cotton twill vary subtly in density and weight across production lots. We inspect fabric lots before cutting and replace or recalibrate materials whenever they fall outside tolerance." data-ko="같은 품번의 데님·화이트 트윌이라도 생산 시기에 따라 밀도와 중량이 미세하게 달라집니다. 르블르스튜디오는 메인 투입 전 원단 로트 편차를 먼저 확인하고, 기준에서 벗어나면 작업에 들어가기 전 원단을 교체하거나 조건을 다시 맞춥니다.">Even under the same item code, denim and cotton twill vary subtly in density and weight across production lots. We inspect fabric lots before cutting and replace or recalibrate materials whenever they fall outside tolerance.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="n-idx" aria-hidden="true">02</span>
+            <div>
+              <p class="kick">Shrinkage</p>
+              <h3 data-en="Shrinkage-Adjusted Pattern Re-Drafting" data-ko="수축률을 반영한 패턴 재수정">Shrinkage-Adjusted Pattern Re-Drafting</h3>
+              <p class="body" data-en="Stretch denim cannot rely on flat measurements alone. We feed actual fabric shrinkage test data back into the pattern so knee, rise, and hem proportions hold after washing." data-ko="스판이 들어간 데님은 평면 실측만 맞춰서는 입었을 때와 세탁 후의 핏이 달라집니다. 원단별 수축률 테스트 결과를 패턴에 다시 얹어, 워싱 후에도 무릎·밑위·밑단 라인이 유지되도록 잡습니다.">Stretch denim cannot rely on flat measurements alone. We feed actual fabric shrinkage test data back into the pattern so knee, rise, and hem proportions hold after washing.</p>
+            </div>
+          </li>
+          <li class="reveal">
+            <span class="n-idx" aria-hidden="true">03</span>
+            <div>
+              <p class="kick">Wash bath</p>
+              <h3 data-en="Washing Bath &amp; Reorder Consistency" data-ko="워싱 탕 차이 관리와 리오더 기준 유지">Washing Bath & Reorder Consistency</h3>
+              <p class="body" data-en="Post-washing defines the final garment. By maintaining bath-level washing data and production standards, we keep both initial bulk orders and repeat reorders aligned in fit and tone." data-ko="데님은 후가공이 결과를 결정합니다. 워싱 탕별 편차를 잡아 주는 데이터와 작업 기준을 함께 관리해, 초도 생산뿐 아니라 리오더에서도 브랜드가 기대하는 같은 핏과 컬러감을 유지합니다.">Post-washing defines the final garment. By maintaining bath-level washing data and production standards, we keep both initial bulk orders and repeat reorders aligned in fit and tone.</p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
   <!-- ── FAQ ───────────────────────────────────────────── -->
   <section class="sec faq" id="faq">
     <div class="wrap">
@@ -1654,6 +1728,7 @@ html[data-lang="en"] .foot-info dd{letter-spacing:0}
         <a href="#process" data-en="Process" data-ko="프로세스">Process</a>
         <a href="#capability" data-en="Capabilities" data-ko="생산 범위">Capabilities</a>
         <a href="#studio" data-en="Certification" data-ko="인증 · 스튜디오">Certification</a>
+        <a href="#notes" data-en="Maker's Note" data-ko="실무 노트">Maker's Note</a>
         <a href="#faq" data-en="FAQ" data-ko="FAQ">FAQ</a>
         <a href="#inquiry" data-en="Inquiry" data-ko="제작 문의">Inquiry</a>
       </nav>
