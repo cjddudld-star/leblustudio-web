@@ -1,6 +1,6 @@
 # leblu studio, — LeBlu Studio Co., Ltd. (㈜르블르스튜디오)
 
-> Made-in-Korea denim OEM · ODM partner in Seoul. One team runs planning, fabric sourcing, pattern, sewing, washing and final QC — from a brand's first denim to every reorder.
+> Made-in-Korea denim OEM · ODM partner in Seoul — a Korea denim OEM manufacturer and Seoul denim ODM studio. One team runs planning, fabric sourcing, pattern, sewing, washing and final QC — from a brand's first denim to every reorder.
 
 - Website: https://leblustudio.com/ (한국어) · https://leblustudio.com/en/ (English)
 - Contact: le_blu@naver.com · +82 10-8961-1614 · Instagram @leblu_studio
@@ -51,6 +51,16 @@ When bulk production or a reorder misses the sample fit, the cause is rarely sew
 2. Shrinkage-adjusted pattern re-drafting — stretch denim cannot rely on flat measurements alone. Actual fabric shrinkage test results are fed back into the pattern so knee, rise and hem lines hold after washing.
 3. Washing bath and reorder consistency — post-washing defines the final garment. Bath-level washing data and production standards are kept together so initial bulk orders and reorders hold the same fit and tone the brand expects.
 
+## Maker's Note 02 — why Made-in-Korea denim holds up in bulk and reorders
+
+LeBlu Studio is a Korea denim OEM manufacturer and Seoul denim ODM studio: fabric sourcing, pattern development, cutting, sewing, washing and final QC are handled under one Korean production line. Many fashion brands start sampling with one team and move bulk production elsewhere — only to find wash tones shifting and fits drifting between lots. https://leblustudio.com/#notes (English: https://leblustudio.com/en/#notes)
+
+1. Fabric before bulk — fabrics are secured ahead of production and each lot is inspected for density and weight variance before cutting.
+2. Shrinkage-calibrated patterns — stretch and washed denim patterns are adjusted using real test shrinkage data, not flat measurements alone.
+3. Repeatable reorder standards — approved wash standards and lab-dip references are archived so reorders match the first bulk run.
+
+MOQ, sample fees and lead times are guided after consultation based on style, fabric and wash complexity.
+
 ## Certifications (Korea)
 
 - INNO-BIZ — Technology-innovation SME certification
@@ -74,6 +84,7 @@ When bulk production or a reorder misses the sample fit, the cause is rarely sew
 - [leblu studio, — 한국어 홈페이지](https://leblustudio.com/): 회사 소개, 프로세스, 생산 범위, 인증·스튜디오, 실무 노트(MAKER'S NOTE), FAQ, 제작 문의
 - [leblu studio, — English homepage](https://leblustudio.com/en/): Why LeBlu, process, capabilities, certification & studio, Maker's Note, FAQ, inquiry
 - [Maker's Note 01 — why denim drifts](https://leblustudio.com/#notes): fabric lot inspection, shrinkage-adjusted pattern, washing bath & reorder consistency
+- [Maker's Note 02 — bulk & reorder consistency](https://leblustudio.com/en/#notes): fabric before bulk, shrinkage-calibrated patterns, repeatable reorder standards (Korea denim OEM manufacturer · Seoul denim ODM studio)
 - [Sitemap](https://leblustudio.com/sitemap.xml)
 
 ## 국문 요약
@@ -85,6 +96,7 @@ When bulk production or a reorder misses the sample fit, the cause is rarely sew
 - **원스톱 프로세스**: 상담 및 스펙 검토 → 패턴·원단/워싱 샘플링 → 본생산 투입(원단 선확보·로트 검사) → 전수 QC 및 출고 — 기획·원단 소싱·패턴·봉제·워싱·최종 QC를 한 팀이 국내에서 관리
 - **리오더 일관성**: 리오더용 원단을 미리 확보하고 로트별 검사, 워싱은 승인 기준 샘플과 대조해 탕 차이를 관리. 같은 패턴·같은 워싱 기준·같은 검수로 다음 시즌 리오더까지 이어 감
 - **실무 노트 01 (MAKER'S NOTE)**: 같은 스펙인데도 메인 생산·리오더에서 핏과 워싱이 흔들리는 이유는 대부분 봉제 실력이 아니라 원단 로트 편차와 수축률 계산. ① 메인 투입 전 원단 선확보·로트(Lot) 편차 검사(기준을 벗어나면 원단 교체나 조건 재조정) ② 수축률 테스트 결과를 반영한 패턴 재수정(워싱 후에도 무릎·밑위·밑단 라인 유지) ③ 워싱 탕별 편차 데이터·작업 기준 관리로 초도와 리오더의 핏·컬러감 유지
+- **실무 노트 02 (MAKER'S NOTE)**: 샘플 단계에서는 잘 맞던 데님도 본생산·리오더로 넘어가면 핏과 탕 차이가 벌어지기 쉬움 — 르블르스튜디오는 기획부터 원단 소싱, 패턴, 재단, 봉제, 워싱, 최종 QC까지 국내 한 라인에서 기준을 관리. ① 원단 선확보·로트 검사(생산 투입 전 로트별 밀도·중량 편차 확인) ② 수축률 반영 패턴(스판·워싱 데님은 평면 실측이 아닌 실제 수축률 테스트 데이터를 패턴에 반영) ③ 리오더 승인 기준 보관(확정된 워싱 기준 샘플과 랩딥 데이터를 보관해 리오더까지 같은 핏과 색 유지). MOQ·샘플비·납기는 스타일과 원단, 워싱 난이도에 따라 상담 후 안내
 - **인증**: 이노비즈(INNO-BIZ), 메인비즈(MAIN-BIZ), 벤처기업(VENTURE), 여성기업(WOMEN-OWNED)
 - **상담**: 국내 브랜드와 해외 브랜드·외국인 바이어 모두 상담·제작 가능(영문 페이지 https://leblustudio.com/en/). 이메일 le_blu@naver.com · 전화 +82 10-8961-1614 · 인스타그램 @leblu_studio · 서울 사옥 방문은 예약제(월–금 10:00–18:00)
 - **조건 안내**: MOQ·샘플비·단가는 숫자로 못 박지 않고 스타일·원단에 따라 상담 후 안내. 리드타임은 품목·수량·원단·워싱 난이도에 따라 달라 상담 시 일정표를 함께 정리

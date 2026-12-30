@@ -646,6 +646,14 @@ html[data-lang="en"] .notes-list h3{letter-spacing:-.01em}
   letter-spacing:-.008em;max-width:60em;text-wrap:pretty;
 }
 html[data-lang="en"] .notes-list p.body{letter-spacing:0}
+.notes-article + .notes-article{margin-top:clamp(54px,7.2vw,96px);padding-top:clamp(54px,7.2vw,96px);border-top:1px solid var(--line)}
+.notes-main{min-width:0}
+.notes-terms{
+  margin-top:2px;padding-top:15px;
+  font-size:12.4px;line-height:1.7;color:var(--slate);letter-spacing:-.006em;
+  max-width:52em;text-wrap:pretty;
+}
+html[data-lang="en"] .notes-terms{letter-spacing:0}
 
 /* ── FAQ ────────────────────────────────────────────────── */
 .faq{background:var(--paper);border-top:1px solid var(--line-soft);border-bottom:1px solid var(--line-soft)}
@@ -1497,41 +1505,84 @@ html[data-lang="en"] .foot-info dd{letter-spacing:0}
   <!-- ── MAKER'S NOTE ─────────────────────────────────── -->
   <section class="sec notes" id="notes">
     <div class="wrap">
-      <div class="notes-grid">
-        <div class="notes-head reveal">
-          <p class="label" data-en="MAKER'S NOTE · 01">MAKER'S NOTE · 01</p>
-          <h2 class="dsp" data-en="Why Denim Reorders Drift — And How We Control It in Seoul">왜 같은 스펙인데 메인 생산에서 핏과 워싱이 흔들릴까?</h2>
-          <p class="lede" data-en="When bulk production or reorders miss the sample fit, the cause is rarely sewing skill—it is fabric lot variation and unadjusted shrinkage.">샘플 때는 완벽했던 데님이 메인 생산이나 리오더에서 무너지는 이유는 대부분 봉제 실력이 아니라 ‘원단 로트’와 ‘수축률 계산’에 있습니다.</p>
-          <p class="notes-more"><a class="link-arrow" href="#inquiry" data-en="Talk to LeBlu Studio <span>→</span>">제작 상담 문의 <span>→</span></a></p>
-        </div>
+      <article class="notes-article" id="note-01" aria-labelledby="note-01-title">
+        <div class="notes-grid">
+          <div class="notes-head reveal">
+            <p class="label" data-en="MAKER'S NOTE · 01">MAKER'S NOTE · 01</p>
+            <h2 class="dsp" id="note-01-title" data-en="Why Denim Reorders Drift — And How We Control It in Seoul">왜 같은 스펙인데 메인 생산에서 핏과 워싱이 흔들릴까?</h2>
+            <p class="lede" data-en="When bulk production or reorders miss the sample fit, the cause is rarely sewing skill—it is fabric lot variation and unadjusted shrinkage.">샘플 때는 완벽했던 데님이 메인 생산이나 리오더에서 무너지는 이유는 대부분 봉제 실력이 아니라 ‘원단 로트’와 ‘수축률 계산’에 있습니다.</p>
+            <p class="notes-more"><a class="link-arrow" href="#inquiry" data-en="Talk to LeBlu Studio <span>→</span>">제작 상담 문의 <span>→</span></a></p>
+          </div>
 
-        <ol class="notes-list">
-          <li class="reveal">
-            <span class="n-idx" aria-hidden="true">01</span>
-            <div>
-              <p class="kick">Fabric lot</p>
-              <h3 data-en="Pre-Cutting Fabric Lot Inspection">원단 선확보와 로트(Lot) 편차 검사</h3>
-              <p class="body" data-en="Even under the same item code, denim and cotton twill vary subtly in density and weight across production lots. We inspect fabric lots before cutting and replace or recalibrate materials whenever they fall outside tolerance.">같은 품번의 데님·화이트 트윌이라도 생산 시기에 따라 밀도와 중량이 미세하게 달라집니다. 르블르스튜디오는 메인 투입 전 원단 로트 편차를 먼저 확인하고, 기준에서 벗어나면 작업에 들어가기 전 원단을 교체하거나 조건을 다시 맞춥니다.</p>
-            </div>
-          </li>
-          <li class="reveal">
-            <span class="n-idx" aria-hidden="true">02</span>
-            <div>
-              <p class="kick">Shrinkage</p>
-              <h3 data-en="Shrinkage-Adjusted Pattern Re-Drafting">수축률을 반영한 패턴 재수정</h3>
-              <p class="body" data-en="Stretch denim cannot rely on flat measurements alone. We feed actual fabric shrinkage test data back into the pattern so knee, rise, and hem proportions hold after washing.">스판이 들어간 데님은 평면 실측만 맞춰서는 입었을 때와 세탁 후의 핏이 달라집니다. 원단별 수축률 테스트 결과를 패턴에 다시 얹어, 워싱 후에도 무릎·밑위·밑단 라인이 유지되도록 잡습니다.</p>
-            </div>
-          </li>
-          <li class="reveal">
-            <span class="n-idx" aria-hidden="true">03</span>
-            <div>
-              <p class="kick">Wash bath</p>
-              <h3 data-en="Washing Bath &amp; Reorder Consistency">워싱 탕 차이 관리와 리오더 기준 유지</h3>
-              <p class="body" data-en="Post-washing defines the final garment. By maintaining bath-level washing data and production standards, we keep both initial bulk orders and repeat reorders aligned in fit and tone.">데님은 후가공이 결과를 결정합니다. 워싱 탕별 편차를 잡아 주는 데이터와 작업 기준을 함께 관리해, 초도 생산뿐 아니라 리오더에서도 브랜드가 기대하는 같은 핏과 컬러감을 유지합니다.</p>
-            </div>
-          </li>
-        </ol>
-      </div>
+          <ol class="notes-list">
+            <li class="reveal">
+              <span class="n-idx" aria-hidden="true">01</span>
+              <div>
+                <p class="kick">Fabric lot</p>
+                <h3 data-en="Pre-Cutting Fabric Lot Inspection">원단 선확보와 로트(Lot) 편차 검사</h3>
+                <p class="body" data-en="Even under the same item code, denim and cotton twill vary subtly in density and weight across production lots. We inspect fabric lots before cutting and replace or recalibrate materials whenever they fall outside tolerance.">같은 품번의 데님·화이트 트윌이라도 생산 시기에 따라 밀도와 중량이 미세하게 달라집니다. 르블르스튜디오는 메인 투입 전 원단 로트 편차를 먼저 확인하고, 기준에서 벗어나면 작업에 들어가기 전 원단을 교체하거나 조건을 다시 맞춥니다.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="n-idx" aria-hidden="true">02</span>
+              <div>
+                <p class="kick">Shrinkage</p>
+                <h3 data-en="Shrinkage-Adjusted Pattern Re-Drafting">수축률을 반영한 패턴 재수정</h3>
+                <p class="body" data-en="Stretch denim cannot rely on flat measurements alone. We feed actual fabric shrinkage test data back into the pattern so knee, rise, and hem proportions hold after washing.">스판이 들어간 데님은 평면 실측만 맞춰서는 입었을 때와 세탁 후의 핏이 달라집니다. 원단별 수축률 테스트 결과를 패턴에 다시 얹어, 워싱 후에도 무릎·밑위·밑단 라인이 유지되도록 잡습니다.</p>
+              </div>
+            </li>
+            <li class="reveal">
+              <span class="n-idx" aria-hidden="true">03</span>
+              <div>
+                <p class="kick">Wash bath</p>
+                <h3 data-en="Washing Bath &amp; Reorder Consistency">워싱 탕 차이 관리와 리오더 기준 유지</h3>
+                <p class="body" data-en="Post-washing defines the final garment. By maintaining bath-level washing data and production standards, we keep both initial bulk orders and repeat reorders aligned in fit and tone.">데님은 후가공이 결과를 결정합니다. 워싱 탕별 편차를 잡아 주는 데이터와 작업 기준을 함께 관리해, 초도 생산뿐 아니라 리오더에서도 브랜드가 기대하는 같은 핏과 컬러감을 유지합니다.</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </article>
+
+      <article class="notes-article" id="note-02" aria-labelledby="note-02-title">
+        <div class="notes-grid">
+          <div class="notes-head reveal">
+            <p class="label" data-en="MAKER'S NOTE · 02">MAKER'S NOTE · 02</p>
+            <h2 class="dsp" id="note-02-title" data-en="Why Made-in-Korea Denim OEM Holds Up in Bulk and Reorders">왜 같은 한국 생산인데 리오더까지 핏과 워싱이 유지될까?</h2>
+            <p class="lede" data-en="Many fashion brands start sampling with one team and move bulk production elsewhere—only to find wash tones shifting and fits drifting between lots. At LeBlu Studio in Seoul, we handle fabric sourcing, pattern development, cutting, sewing, washing, and final QC under one Korean production line.">샘플 단계에서는 잘 맞던 데님도 본생산과 리오더로 넘어가면 핏과 탕 차이가 벌어지는 경우가 많습니다. 르블르스튜디오는 기획부터 원단 소싱, 패턴, 재단, 봉제, 워싱, 최종 QC까지 국내 한 라인에서 기준을 쥐고 관리합니다.</p>
+            <p class="notes-more"><a class="link-arrow" href="#inquiry" data-en="Talk to LeBlu Studio <span>→</span>">제작 상담 문의 <span>→</span></a></p>
+          </div>
+
+          <div class="notes-main">
+            <ol class="notes-list">
+              <li class="reveal">
+                <span class="n-idx" aria-hidden="true">01</span>
+                <div>
+                  <p class="kick">Fabric QC</p>
+                  <h3 data-en="Fabric before bulk">원단 선확보 · 로트 검사</h3>
+                  <p class="body" data-en="We secure fabrics ahead of production and inspect each lot for density and weight variance before cutting.">생산 투입 전 원단을 미리 확보하고 로트별 밀도·중량 편차를 먼저 확인합니다.</p>
+                </div>
+              </li>
+              <li class="reveal">
+                <span class="n-idx" aria-hidden="true">02</span>
+                <div>
+                  <p class="kick">Pattern</p>
+                  <h3 data-en="Shrinkage-calibrated patterns">수축률 반영 패턴</h3>
+                  <p class="body" data-en="Stretch and washed denim patterns are adjusted using real test shrinkage data, not flat measurements alone.">스판·워싱 데님은 평면 실측이 아닌 실제 수축률 테스트 데이터를 패턴에 반영합니다.</p>
+                </div>
+              </li>
+              <li class="reveal">
+                <span class="n-idx" aria-hidden="true">03</span>
+                <div>
+                  <p class="kick">Lab dip</p>
+                  <h3 data-en="Repeatable reorder standards">리오더 승인 기준 보관</h3>
+                  <p class="body" data-en="Approved wash standards and lab-dip references are archived so reorders match the first bulk run.">확정된 워싱 기준 샘플과 랩딥 데이터를 보관해 리오더까지 같은 핏과 색을 맞춥니다.</p>
+                </div>
+              </li>
+            </ol>
+            <p class="notes-terms reveal" data-en="MOQ, sample fees, and lead times are guided after consultation based on style, fabric, and wash complexity.">MOQ·샘플비·납기는 스타일과 원단, 워싱 난이도에 따라 상담 후 안내드립니다.</p>
+          </div>
+        </div>
+      </article>
     </div>
   </section>
 
@@ -1793,7 +1844,7 @@ html[data-lang="en"] .foot-info dd{letter-spacing:0}
   };
   var DESC = {
     ko: '㈜르블르스튜디오 — 메이드 인 코리아 데님 OEM·ODM 파트너. 기획, 원단 소싱, 패턴, 봉제, 워싱, 최종 QC까지 한 팀이 끝까지 책임지고 납품합니다.',
-    en: 'LeBlu Studio — a Made in Korea denim OEM/ODM partner. Planning, fabric sourcing, pattern, sewing, washing and final QC, owned by one team through delivery.'
+    en: 'LeBlu Studio — a Korea denim OEM manufacturer and Seoul denim ODM studio. Planning, fabric sourcing, pattern, sewing, washing and final QC by one team in Korea.'
   };
 
   var i18n = Array.prototype.slice.call(document.querySelectorAll('[data-en]'));
